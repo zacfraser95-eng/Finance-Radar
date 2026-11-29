@@ -1,25 +1,5 @@
 [
   {
-    "id": "signal-03e5fa00feb4",
-    "title": "FINS2615 End of Term Workshop Registration",
-    "organiser": "FINSOC",
-    "url": "https://forms.gle/tK54m98fnWbVjVsH9",
-    "source_url": "https://linktr.ee/finsocunsw",
-    "status": "date_unverified",
-    "note": "Public bio link only; date, availability and eligibility not confirmed.",
-    "checked_on": "2026-11-29"
-  },
-  {
-    "id": "signal-77c8b5b69e2a",
-    "title": "FINS2624 End of Term Workshop Registration",
-    "organiser": "FINSOC",
-    "url": "https://forms.gle/YAdy4B93CiBfDg5W9",
-    "source_url": "https://linktr.ee/finsocunsw",
-    "status": "date_unverified",
-    "note": "Public bio link only; date, availability and eligibility not confirmed.",
-    "checked_on": "2026-11-29"
-  },
-  {
     "id": "signal-4066adefee78",
     "title": "Crack the Case workshop with L.E.K Consulting",
     "organiser": "UNSW FinTechSoc",
@@ -27,6 +7,6 @@
     "source_url": "https://linktr.ee/unswfintechsoc",
     "status": "date_unverified",
     "note": "Public Google Form accessible but the event date and time are not confirmed.",
-    "checked_on": "2026-11-29"
+    "checked_on": "2026-11-30"
   }
 ]
