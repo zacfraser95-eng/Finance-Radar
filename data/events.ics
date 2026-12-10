@@ -7,4 +7,19 @@ X-WR-CALNAME:Finance Radar - Confirmed Events
 X-WR-TIMEZONE:Australia/Sydney
 X-WR-CALDESC:Currently confirmed UNSW and Sydney finance events. Check orga
  niser details.
+BEGIN:VEVENT
+UID:evt-a8a67ef9ea6b@finance-radar.unsw-student
+DTSTAMP:20261210T142548Z
+DTSTART:20270210T010000Z
+DTEND:20270210T020000Z
+SUMMARY:Webinar I Integrating climate and cyber risks into real asset portf
+ olio management
+DESCRIPTION:Organiser: CFA Society Australia\nEligibility: Professional eve
+ nt — check non-member registration fees and student eligibility. Listed 
+ audience: Members\, Candidates\, Industry professionals.\nOriginal listing
+ : https://web.cvent.com/event/4ec3478c-ca79-46f9-8d44-059efcec3b3c/summary
+LOCATION:Online via Zoom
+URL:https://web.cvent.com/event/4ec3478c-ca79-46f9-8d44-059efcec3b3c/summar
+ y
+END:VEVENT
 END:VCALENDAR
