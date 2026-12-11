@@ -9,7 +9,7 @@ X-WR-CALDESC:Currently confirmed UNSW and Sydney finance events. Check orga
  niser details.
 BEGIN:VEVENT
 UID:evt-a8a67ef9ea6b@finance-radar.unsw-student
-DTSTAMP:20261210T142548Z
+DTSTAMP:20261211T091328Z
 DTSTART:20270210T010000Z
 DTEND:20270210T020000Z
 SUMMARY:Webinar I Integrating climate and cyber risks into real asset portf
@@ -21,5 +21,33 @@ DESCRIPTION:Organiser: CFA Society Australia\nEligibility: Professional eve
 LOCATION:Online via Zoom
 URL:https://web.cvent.com/event/4ec3478c-ca79-46f9-8d44-059efcec3b3c/summar
  y
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-536a6e7cd2f2@finance-radar.unsw-student
+DTSTAMP:20261211T091328Z
+DTSTART:20270217T040000Z
+DTEND:20270217T050000Z
+SUMMARY:Preparing for interviews workshop
+DESCRIPTION:Organiser: UNSW Employability\nEligibility: All students and re
+ cent graduates\; verify with organiser.\nOriginal listing: https://www.eve
+ ntbrite.com.au/e/preparing-for-interviews-workshop-tickets-2006235481331?a
+ ff=oddtdtcreator
+LOCATION:Online
+URL:https://www.eventbrite.com.au/e/preparing-for-interviews-workshop-ticke
+ ts-2006235481331?aff=oddtdtcreator
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-b129944b3e58@finance-radar.unsw-student
+DTSTAMP:20261211T091328Z
+DTSTART:20270225T020000Z
+DTEND:20270225T030000Z
+SUMMARY:Job Search Strategies workshop
+DESCRIPTION:Organiser: UNSW Employability\nEligibility: All students and re
+ cent graduates\; verify with organiser.\nOriginal listing: https://www.eve
+ ntbrite.com.au/e/job-search-strategies-workshop-tickets-2006236509406?aff=
+ oddtdtcreator
+LOCATION:Online
+URL:https://www.eventbrite.com.au/e/job-search-strategies-workshop-tickets-
+ 2006236509406?aff=oddtdtcreator
 END:VEVENT
 END:VCALENDAR
