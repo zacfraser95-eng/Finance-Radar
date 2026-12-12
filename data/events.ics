@@ -9,7 +9,7 @@ X-WR-CALDESC:Currently confirmed UNSW and Sydney finance events. Check orga
  niser details.
 BEGIN:VEVENT
 UID:evt-a8a67ef9ea6b@finance-radar.unsw-student
-DTSTAMP:20261211T091328Z
+DTSTAMP:20261212T055111Z
 DTSTART:20270210T010000Z
 DTEND:20270210T020000Z
 SUMMARY:Webinar I Integrating climate and cyber risks into real asset portf
@@ -24,7 +24,7 @@ URL:https://web.cvent.com/event/4ec3478c-ca79-46f9-8d44-059efcec3b3c/summar
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-536a6e7cd2f2@finance-radar.unsw-student
-DTSTAMP:20261211T091328Z
+DTSTAMP:20261212T055111Z
 DTSTART:20270217T040000Z
 DTEND:20270217T050000Z
 SUMMARY:Preparing for interviews workshop
@@ -38,7 +38,7 @@ URL:https://www.eventbrite.com.au/e/preparing-for-interviews-workshop-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-b129944b3e58@finance-radar.unsw-student
-DTSTAMP:20261211T091328Z
+DTSTAMP:20261212T055111Z
 DTSTART:20270225T020000Z
 DTEND:20270225T030000Z
 SUMMARY:Job Search Strategies workshop
